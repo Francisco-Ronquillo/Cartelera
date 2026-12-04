@@ -1,0 +1,12 @@
+Pon aquí las imágenes de los pósters (jpg, png, webp o svg). La ruta debe
+coincidir exactamente con el nombre y la extensión del archivo.
+
+Al agregar una película, en el campo "Póster" escribe la ruta:
+  /posters/nombre-del-archivo.svg
+
+Para cambiar un póster que ya existe en la base de datos:
+  UPDATE movies SET poster_url = '/posters/parasitos.svg' WHERE title = 'Parásitos';
+
+Los pósters incluidos son:
+  /posters/parasitos.svg
+  /posters/laberinto-del-fauno.svg
